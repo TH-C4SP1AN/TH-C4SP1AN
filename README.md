@@ -1,16 +1,14 @@
-## Hi there 👋
 
-<!--
-**TH-C4SP1AN/TH-C4SP1AN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=120&section=header&text=Hi.&fontColor=00FF41&fontSize=45&animation=blinkCursor" alt="banner"/>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=800&color=00FF41&background=0D1117&multiline=true&repeat=false&width=600&height=100&lines=%3E+Initializing+thez...;%3E+Access+granted_" alt="boot"/>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&pause=1000&delay=5000&color=39FF14&center=true&repeat=false&width=1000&lines=Estudiante+de+Ing.+Inform%C3%A1tica%2C+Linux+%7C+Redes+%7C+Cybersecurity+%26+Ethical+Hacking)](https://git.io/typing-svg)
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,kali,bash,python,mysql,git,github,aws&theme=dark" />
+</p>
